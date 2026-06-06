@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minh Hoàng | Digital Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600&family=Inter:wght@300;400;600;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navbar (Fixed Top) -->
+    <header class="top-nav">
+        <div class="nav-container">
+            <div class="logo">M.HOÀNG_</div>
+            <nav class="nav-links">
+                <a href="#home">01. Trang chủ</a>
+                <a href="#projects">02. Dự án</a>
+                <a href="#skills">03. Kỹ năng</a>
+                <a href="#reflection">04. Tổng kết</a>
+                <a href="#contact">05. Liên hệ</a>
+            </nav>
+            <div class="menu-btn">☰</div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- 1. TRANG CHỦ -->
+        <section id="home" class="section hero-section">
+            <div class="hero-container hidden">
+                <p class="greeting">>> Xin chào, tôi là</p>
+                <h1 class="big-heading">Nguyễn Minh Hoàng.</h1>
+                <h2 class="sub-heading">Kỹ sư Phần mềm & Công nghệ số.</h2>
+                
+                <div class="hero-details">
+                    <div class="detail-box">
+                        <span class="label">Mã sinh viên</span>
+                        <span class="value">25023478</span>
+                    </div>
+                    <div class="detail-box">
+                        <span class="label">Đơn vị</span>
+                        <span class="value">ĐHQGHN - UET</span>
+                    </div>
+                </div>
+
+                <p class="hero-desc">
+                    Tôi là một sinh viên đam mê công nghệ, chuyên xây dựng các giải pháp kỹ thuật số và ứng dụng Trí tuệ nhân tạo. 
+                    Portfolio này không chỉ là nơi lưu trữ các dự án cá nhân, mà còn là một minh chứng sống động cho quá trình tôi 
+                    phát triển tư duy logic, kỹ năng lập trình và trách nhiệm đạo đức trong môi trường số hóa.
+                </p>
+
+                <div class="hero-cta">
+                    <a href="#projects" class="btn btn-primary">Khám phá Dự án</a>
+                    <a href="#contact" class="btn btn-outline">Liên hệ ngay</a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+                <p>Cuộn xuống</p>
+            </div>
+        </section>
+
+        <!-- 2. DỰ ÁN -->
+        <section id="projects" class="section projects-section">
+            <div class="section-container">
+                <div class="section-header hidden">
+                    <span class="section-num">02.</span>
+                    <h2 class="section-title">Hệ Thống Kết Quả Dự Án</h2>
+                    <div class="title-line"></div>
+                </div>
+                
+                <p class="section-intro hidden">Tập hợp 6 bài tập lớn trong khóa học, thể hiện sự am hiểu từ thao tác dữ liệu cơ bản đến ứng dụng Trí tuệ nhân tạo phức tạp.</p>
+
+                <div class="projects-wrapper">
+                    <!-- Project 1 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 1</span>
+                                <span class="project-tag">Quản lý tệp tin</span>
+                            </div>
+                            <h3 class="project-name">Thao tác cơ bản với tệp tin và thư mục</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Xây dựng một cấu trúc thư mục tối ưu, logic và khoa học. Đảm bảo quy tắc đặt tên tệp được chuẩn hóa, giúp dễ dàng phân loại, sao lưu và tìm kiếm dữ liệu với khối lượng lớn.</p>
+                                <p><strong>Kết quả đạt được:</strong> Thiết lập thành công hệ thống phân cấp thư mục theo dự án và thời gian. Quy định rõ ràng naming convention (VD: <code>[Date]_[Project]_[Version]</code>).</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/1.4.pdf" target="_blank" class="btn-link">📄 Báo Cáo Cấu Trúc (PDF)</a>
+                                </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 2</span>
+                                <span class="project-tag">Tìm kiếm nâng cao</span>
+                            </div>
+                            <h3 class="project-name">Tìm kiếm và đánh giá thông tin học thuật</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Làm chủ các công cụ tìm kiếm trên Internet và đánh giá tính xác thực của thông tin.</p>
+                                <p><strong>Kết quả đạt được:</strong> Sử dụng thành thạo và linh hoạt kết hợp trên 4 toán tử tìm kiếm chuyên sâu (<code>site:</code>, <code>filetype:</code>, <code>intitle:</code>, <code>" "</code>). Phân tích sâu sắc chiến lược lọc nhiễu và bảng đánh giá độ tin cậy của 5 nguồn tài liệu học thuật khác nhau.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/2.4.pdf" target="_blank" class="btn-link">📄 Đánh Giá Nguồn Tin (PDF)</a>
+                                </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 3</span>
+                                <span class="project-tag">Prompt Engineering</span>
+                            </div>
+                            <h3 class="project-name">Kỹ thuật Viết Prompt hiệu quả</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Giao tiếp hiệu quả với các Mô hình ngôn ngữ lớn (LLMs) như ChatGPT/Claude.</p>
+                                <p><strong>Kết quả đạt được:</strong> Xây dựng bộ prompt theo cấu trúc "Vai trò - Bối cảnh - Nhiệm vụ - Ràng buộc". So sánh trực quan và phân tích chi tiết sự khác biệt lớn về chất lượng đầu ra giữa một prompt chung chung và một prompt đã được tối ưu hóa.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/3.4.pdf" target="_blank" class="btn-link">📄 Nhật ký Prompt (PDF)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 4</span>
+                                <span class="project-tag">Làm việc nhóm</span>
+                            </div>
+                            <h3 class="project-name">Sử dụng công cụ hợp tác trực tuyến</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Vận hành dự án nhóm mượt mà thông qua các nền tảng số.</p>
+                                <p><strong>Kết quả đạt được:</strong> Khởi tạo và thiết lập các không gian làm việc (Workspace) trên Notion/Trello. Tích hợp tính năng theo dõi tiến độ (Kanban board), phân công công việc (Task assignment) và bình luận thời gian thực.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/4.4.pdf" target="_blank" class="btn-link">📄 Báo cáo Làm Việc Nhóm (PDF)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 5 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 5</span>
+                                <span class="project-tag">Generative AI</span>
+                            </div>
+                            <h3 class="project-name">AI tạo sinh hỗ trợ sáng tạo nội dung</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Ứng dụng AI vào thiết kế đồ họa và sản xuất văn bản đa phương tiện.</p>
+                                <p><strong>Kết quả đạt được:</strong> Trưng bày bộ sản phẩm nội dung chất lượng cao bao gồm hình ảnh thiết kế (sử dụng Midjourney/DALL-E) và kịch bản truyền thông được tinh chỉnh. Thể hiện tư duy làm chủ công cụ chứ không phụ thuộc.</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/5.4.pdf" target="_blank" class="btn-link">📄 Sản Phẩm Nội Dung (PDF)</a>
+                                </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 6 -->
+                    <div class="project-card hidden">
+                        <div class="project-content">
+                            <div class="project-meta">
+                                <span class="project-id">Bài Tập 6</span>
+                                <span class="project-tag">AI Ethics</span>
+                            </div>
+                            <h3 class="project-name">Sử dụng AI có trách nhiệm</h3>
+                            <div class="project-body">
+                                <p><strong>Mục tiêu:</strong> Nhận thức và đối mặt với các vấn đề đạo đức, thiên kiến và bản quyền trong AI.</p>
+                                <p><strong>Kết quả đạt được:</strong> Đề xuất một "Bộ nguyên tắc cá nhân gồm 7 điều" khi ứng dụng AI vào học tập và nghiên cứu. Phân tích sâu sắc các rủi ro về rò rỉ dữ liệu và cách xác minh sự thật độc lập (Fact-checking).</p>
+                            </div>
+                            <div class="project-links">
+                                <a href="docs/6.4.pdf" target="_blank" class="btn-link">📄 Bộ Nguyên Tắc Đạo Đức (PDF)</a>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. KỸ NĂNG -->
+        <section id="skills" class="section skills-section">
+            <div class="section-container">
+                <div class="section-header hidden">
+                    <span class="section-num">03.</span>
+                    <h2 class="section-title">Hồ Sơ Năng Lực & Kỹ Năng</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Kỹ năng cứng -->
+                    <div class="skill-category hidden">
+                        <div class="cat-header">
+                            <div class="icon">&lt;/&gt;</div>
+                            <h3>Lập trình & Kỹ thuật</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-name">Java / Python</div>
+                                <div class="skill-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">Web (HTML, CSS, JS)</div>
+                                <div class="skill-bar"><div class="progress" style="width: 90%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">Data Structures & SQL</div>
+                                <div class="skill-bar"><div class="progress" style="width: 80%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">Git / Version Control</div>
+                                <div class="skill-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Kỹ năng Công nghệ số -->
+                    <div class="skill-category hidden">
+                        <div class="cat-header">
+                            <div class="icon">✦</div>
+                            <h3>Công nghệ số & AI</h3>
+                        </div>
+                        <ul class="skill-list">
+                            <li>
+                                <div class="skill-name">Prompt Engineering (LLMs)</div>
+                                <div class="skill-bar"><div class="progress" style="width: 95%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">Data Research & Fact-checking</div>
+                                <div class="skill-bar"><div class="progress" style="width: 90%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">Generative AI (Images/Text)</div>
+                                <div class="skill-bar"><div class="progress" style="width: 85%;"></div></div>
+                            </li>
+                            <li>
+                                <div class="skill-name">UI/UX Basic Principles</div>
+                                <div class="skill-bar"><div class="progress" style="width: 75%;"></div></div>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Kỹ năng Mềm -->
+                    <div class="skill-category hidden full-width">
+                        <div class="cat-header">
+                            <div class="icon">⚄</div>
+                            <h3>Kỹ năng Mềm & Công cụ</h3>
+                        </div>
+                        <div class="tags-container">
+                            <span class="tag">Tư duy phản biện (Critical Thinking)</span>
+                            <span class="tag">Làm việc nhóm (Teamwork)</span>
+                            <span class="tag">Quản lý thời gian</span>
+                            <span class="tag">Tự học (Self-learning)</span>
+                            <span class="tag">Notion</span>
+                            <span class="tag">Trello</span>
+                            <span class="tag">Figma</span>
+                            <span class="tag">Microsoft Office / Google Workspace</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. TỔNG KẾT & ĐÁNH GIÁ (YÊU CẦU CỦA RUBRIC) -->
+        <section id="reflection" class="section reflection-section">
+            <div class="section-container">
+                <div class="section-header hidden">
+                    <span class="section-num">04.</span>
+                    <h2 class="section-title">Tổng Kết & Đánh Giá</h2>
+                    <div class="title-line"></div>
+                </div>
+
+                <div class="reflection-box hidden">
+                    <div class="quote">
+                        "Công nghệ số không chỉ là tập hợp của các công cụ, mà là một ngôn ngữ mới để tái cấu trúc tư duy và giải quyết vấn đề."
+                    </div>
+                    
+                    <div class="reflection-content-grid">
+                        <div class="ref-block">
+                            <h4>01 / Trải nghiệm & Cảm nhận cá nhân</h4>
+                            <p>Quá trình xây dựng Portfolio này là một hành trình nhìn lại bản thân. Từ những bài tập nhỏ rời rạc ban đầu, tôi đã học được cách xâu chuỗi chúng thành một hệ thống logic. Niềm vui lớn nhất là khi thấy những dòng code và kiến thức lý thuyết có thể biến thành một sản phẩm thực tế, có giao diện, có tương tác, và mang đậm dấu ấn cá nhân của chính mình.</p>
+                        </div>
+                        <div class="ref-block">
+                            <h4>02 / Giá trị tri thức cốt lõi</h4>
+                            <p>Điều quan trọng nhất tôi nhận được không phải là việc biết thêm một vài công cụ mới, mà là <strong>"Tư duy hệ thống"</strong> và <strong>"Tư duy làm chủ AI"</strong>. Tôi hiểu được cơ chế phân loại dữ liệu tối ưu, sức mạnh của các toán tử tìm kiếm, và đặc biệt là cách viết Prompt hiệu quả để biến AI từ một công cụ thụ động thành một trợ lý đắc lực thực sự.</p>
+                        </div>
+                        <div class="ref-block">
+                            <h4>03 / Thách thức & Sự trưởng thành</h4>
+                            <p>Thách thức lớn nhất đối với tôi là đối diện với "AI Ethics" (Đạo đức AI). Việc xây dựng bộ nguyên tắc cá nhân buộc tôi phải tư duy phản biện liên tục về ranh giới giữa việc "hỗ trợ" và "gian lận". Sự trưởng thành thể hiện ở chỗ: Tôi không còn sợ bị AI thay thế, mà tự tin rằng mình biết cách tận dụng nó một cách có trách nhiệm để gia tăng năng suất.</p>
+                        </div>
+                        <div class="ref-block">
+                            <h4>04 / Định hướng tương lai</h4>
+                            <p>Trong thời gian tới, tôi sẽ áp dụng trực tiếp kỹ năng Prompt Engineering và quản lý dữ liệu vào các dự án nghiên cứu lớn hơn trên trường. Đồng thời, tiếp tục trau dồi các ngôn ngữ lập trình cốt lõi để không chỉ sử dụng phần mềm, mà còn là người trực tiếp tham gia vào quá trình kiến tạo ra các công nghệ số của tương lai.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. LIÊN HỆ -->
+        <section id="contact" class="section contact-section">
+            <div class="section-container">
+                <div class="section-header center hidden">
+                    <span class="section-num">05.</span>
+                    <h2 class="section-title">Kết Nối Với Tôi</h2>
+                </div>
+
+                <div class="contact-terminal hidden">
+                    <div class="term-header">
+                        <div class="circles">
+                            <span class="circle red"></span>
+                            <span class="circle yellow"></span>
+                            <span class="circle green"></span>
+                        </div>
+                        <div class="term-title">hoang@developer:~</div>
+                    </div>
+                    <div class="term-body">
+                        <div class="command">
+                            <span class="prompt">➜</span> <span class="path">~</span> <span class="cmd">cat contact.json</span>
+                        </div>
+                        <div class="output">
+{
+  "name": "Nguyễn Minh Hoàng",
+  "status": "Sẵn sàng đón nhận cơ hội mới",
+  "email": "<a href="mailto:25023478@vnu.edu.vn" class="highlight">25023478@vnu.edu.vn</a>",
+  "social_networks": {
+    "github": "<a href="https://github.com/MinhHoang2307" target="_blank" class="highlight">github.com/MinhHoang2307</a>"
+  },
+  "message": "Hãy gửi email cho tôi nếu bạn muốn trao đổi về công nghệ!"
+}
+                        </div>
+                        <div class="command mt-20">
+                            <span class="prompt">➜</span> <span class="path">~</span> <span class="cursor">_</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="btn-center hidden">
+                    <a href="mailto:25023478@vnu.edu.vn" class="btn btn-primary big-btn">Gửi Email Giao Lưu</a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p class="branding">M.HOÀNG_</p>
+            <p>Thiết kế và Phát triển bởi Nguyễn Minh Hoàng © 2026</p>
+            <p class="small-text">Bài tập dự án cá nhân (Digital Portfolio) - Môn Công nghệ số</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
